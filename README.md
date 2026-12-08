@@ -41,6 +41,8 @@
 
 > 👉 **深度对比**：[香港 vs 日本大阪 vs 马来西亚 3 个网络标签真实配额与线路解析（含官网实盘截图）](./regions-comparison.md)
 
+> 🔍 **实测指南**：[Evoxt 官方 Looking Glass 测试 IP 大全与购前/购后验机命令](./looking-glass-and-test-guide.md)
+
 ---
 
 ## 3. 注册、下单与优惠码 `AFF5360-yang` 使用步骤
