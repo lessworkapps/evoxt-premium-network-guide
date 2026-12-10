@@ -76,5 +76,6 @@
 
 - **注册与购买（含返利链接）**：[https://console.evoxt.com/aff.php?aff=5360](https://console.evoxt.com/aff.php?aff=5360)
 - **专属优惠码**：`AFF5360-yang`
+- **日本大阪 VM-0.5 ($2.99/月) 实机跑分与三网回程实测**：[./osaka-benchmark.md](./osaka-benchmark.md)
 
 *(如果你有具体的测试数据或使用反馈，欢迎在 Issues 中交流补充。)*
