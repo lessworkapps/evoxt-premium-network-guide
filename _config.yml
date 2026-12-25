@@ -1,0 +1,7 @@
+title: Evoxt Premium Network Guide & Real Benchmarks
+description: Real-world benchmarks for Evoxt Malaysia Premium Plus and Japan Osaka VM-0.5 (EPYC Genoa, NVMe FIO, 3-ISP return routing), Alipay checkout guide, and 5% recurring promo code AFF5360-yang.
+url: "https://lessworkapps.github.io"
+baseurl: "/evoxt-premium-network-guide"
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
